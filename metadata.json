@@ -1,0 +1,6 @@
+{
+  "name": "Eternal Remembrance — Obituary & Memorial Portal",
+  "description": "A dignified funeral obituary and online memorial portal featuring multi-language memorial poster generation, virtual candles, photo slideshows, and condolence tributes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
